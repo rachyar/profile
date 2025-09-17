@@ -280,7 +280,7 @@ export default function Home() {
                 <FaLinkedin size={28} className="text-blue-400" />
               </a>
               <a
-                href="https://instagram.com/ac_21ht"
+                href="https://instagram.com/dev_see_"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 rounded-full bg-white/10 hover:bg-white/20 transition"
